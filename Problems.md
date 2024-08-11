@@ -7,7 +7,7 @@
 
 ### - How to prevent
 1. Check graphics ratio [Steps 8 - 12](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/wiki/3=Setup-Autosplit#8-double-click-dolphin)
-2. Setup Images for Auto Split Again[Steps 15 - 22](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/wiki/3=Setup-Autosplit#15-click-autosplit-)
+2. Setup Images for Auto Split Again [Steps 15 - 22](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/wiki/3=Setup-Autosplit#15-click-autosplit-)
 
 ------------
 
