@@ -6,10 +6,8 @@
 - dolphin ratio is not 4:3
 
 ### - How to prevent
-+ Click select window
-+ select application/window
-+ click align region
-+ select image
+1. Check graphics ratio [Steps 8 - 12](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/wiki/3=Setup-Autosplit#8-double-click-dolphin)
+2. Setup Images for Auto Split Again[Steps 15 - 22](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/wiki/3=Setup-Autosplit#15-click-autosplit-)
 
 ------------
 
@@ -17,6 +15,3 @@
 ### - Do you have plex or iris (both these softwares change brightness and the colors of the screen)? 
 - You have to turn them off when using Auto Split (Since this software compares images)
 ### - Other
-+ click select window
-+ align region
-+ select loading screen (the game must match this screem)
