@@ -21,7 +21,7 @@
 
 
 ### 5. Click Lastest Version <a name="qWaDI_xQ-cI1yt9cskBUS"></a>
-I reommend Python 3.12
+I recommend Python 3.12
 
 ![Click Lastest Version](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-4.png)
 
