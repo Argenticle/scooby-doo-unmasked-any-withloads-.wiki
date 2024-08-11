@@ -109,7 +109,7 @@ Must match what you put livesplit
 
 
 ### 18. Click "Dolphin 2407 | JIT64 DC | Direct3D 11 | HLE | Scooby-Doo! - Unmasked (G5DE78)"
-MAKE SURE PRESS START SCREEN
+MAKE SURE THE SCREEN MATCHES ALIGN REGION IMAGE
 
 ![Click "Dolphin 2407 | JIT64 DC | Direct3D 11 | HLE | Scooby-Doo! - Unmasked (G5DE78)"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-21.png)
 
