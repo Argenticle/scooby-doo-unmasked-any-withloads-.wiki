@@ -1,157 +1,144 @@
 ### 1. Click "AutoSplit"
 
-![Click "AutoSplit"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-0.png)
+![Click "AutoSplit"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-0.png)
 
 
 ### 2. Click "Right" untill you see hotkeys
 
-![Click "Right" untill you see hotkeys](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-1.png)
+![Click "Right" untill you see hotkeys](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-1.png)
 
 
 ### 3. Click "Hotkeys"
 
-![Click "Hotkeys"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-2.png)
+![Click "Hotkeys"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-2.png)
 
 
 ### 4. Click "Press a key..." for Start
 Must match what you put livesplit
 
-![Click "Press a key..." for Start](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-3.png)
+![Click "Press a key..." for Start](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-3.png)
 
 
 #### 4.1. Click "Press a key..." for reset
 Must match what you put livesplit
 
-![Click "Press a key..." for reset](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-4.png)
+![Click "Press a key..." for reset](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-4.png)
 
 
 #### 4.2. Click "Press a key..." for undo
 Must match what you put livesplit
 
-![Click "Press a key..." for undo](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-5.png)
+![Click "Press a key..." for undo](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-5.png)
 
 
 #### 4.3. Click "Press a key..." for skip
 Must match what you put livesplit
 
-![Click "Press a key..." for skip](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-6.png)
+![Click "Press a key..." for skip](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-6.png)
 
 
 #### 4.4. Click "Press a key..." for pause
 Must match what you put livesplit
 
-![Click "Press a key..." for pause](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-7.png)
+![Click "Press a key..." for pause](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-7.png)
 
 
 ### 5. Click "Close"
 
-![Click "Close"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-8.png)
+![Click "Close"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-8.png)
 
 
 ### 6. Click "scooby-doo.unmasked" to images you download
 
-![Click "scooby-doo.unmasked" to images you download](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-9.png)
+![Click "scooby-doo.unmasked" to images you download](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-9.png)
 
 
 ### 7. Click "Select folder"
 
-![Click "Select folder"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-10.png)
+![Click "Select folder"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-10.png)
 
 
 ### 8. Double Click "Dolphin"
 
-![Double Click "Dolphin"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-11.png)
+![Double Click "Dolphin"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-11.png)
 
 
 ### 9. Click "Graphics"
 
-![Click "Graphics"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-12.png)
+![Click "Graphics"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-12.png)
 
 
 ### 10. Click Drop Down for Aspect Ratio "Auto"
 
-![Click Drop Down for Aspect Ratio "Auto"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-13.png)
+![Click Drop Down for Aspect Ratio "Auto"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-13.png)
 
 
 ### 11. Click "Force 4:3"
 
-![Click "Force 4:3"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-14.png)
+![Click "Force 4:3"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-14.png)
 
 
 ### 12. Click "Close"
 
-![Click "Close"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-15.png)
+![Click "Close"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-15.png)
 
 
 ### 13. Double Click "Scooby-Doo! - Unmasked"
 
-![Double Click "Scooby-Doo! - Unmasked"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-16.png)
+![Double Click "Scooby-Doo! - Unmasked"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-16.png)
 
 
 ### 14. Wait until loading screen pop ups
 
-![Wait until loading screen pop ups](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-17.png)
+![Wait until loading screen pop ups](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-17.png)
 
 
 ### 15. Click "AutoSplit "
 
-![Click "AutoSplit "](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-18.png)
+![Click "AutoSplit "](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-18.png)
 
 
 ### 16. Click "Reload Start Image"
 
-![Click "Reload Start Image"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-19.png)
+![Click "Reload Start Image"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-19.png)
 
 
 ### 17. Click "Select Window"
 
-![Click "Select Window"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-20.png)
+![Click "Select Window"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-20.png)
 
 
-### 18. Click "AutoSplit"
-
-![Click "AutoSplit"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-21.png)
-
-
-### 19. Click "Select Window"
-
-![Click "Select Window"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-22.png)
-
-
-### 20. Click "AutoSplit"
-
-![Click "AutoSplit"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-23.png)
-
-
-### 21. Click "Dolphin 2407 | JIT64 DC | Direct3D 11 | HLE | Scooby-Doo! - Unmasked (G5DE78)"
+### 18. Click "Dolphin 2407 | JIT64 DC | Direct3D 11 | HLE | Scooby-Doo! - Unmasked (G5DE78)"
 MAKE SURE PRESS START SCREEN
 
-![Click "Dolphin 2407 | JIT64 DC | Direct3D 11 | HLE | Scooby-Doo! - Unmasked (G5DE78)"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-24.png)
+![Click "Dolphin 2407 | JIT64 DC | Direct3D 11 | HLE | Scooby-Doo! - Unmasked (G5DE78)"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-21.png)
 
 
-### 22. Click "Align Region"
+### 19. Click "AutoSplit"
 
-![Click "Align Region"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-25.png)
-
-
-### 23. Click "AlignRegion" Image
-
-![Click "AlignRegion" Image](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-26.png)
+![Click "AutoSplit"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-22.png)
 
 
-### 24. Click "Open"
+### 20. Click "Align Region"
 
-![Click "Open"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-27.png)
-
-
-### 25. Click "File"
-
-![Click "File"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-28.png)
+![Click "Align Region"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-23.png)
 
 
-### 26. Click "Save Profile"
+### 21. Click "AlignRegion" Image
 
-![Click "Save Profile"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit/step-29.png)
+![Click "AlignRegion" Image](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-24.png)
 
 
+### 22. Click "Open"
 
+![Click "Open"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-25.png)
+
+
+### 23. Click "File"
+
+![Click "File"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-26.png)
+
+
+### 24. Click "Save Profile"
+
+![Click "Save Profile"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-27.png)
