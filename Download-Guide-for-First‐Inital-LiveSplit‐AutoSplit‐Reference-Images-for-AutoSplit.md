@@ -129,7 +129,7 @@ I reommend Python 3.12
 ![Go to github](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-24.png)
 
 
-### 17. Click "scooby-doo.unmasked.any.withloads.v0.56.zip" <a name="5u7BgfodesVOCyKLldh7M"></a>
+### 17. Click "scooby-doo.unmasked.any.withloads" the latest version <a name="5u7BgfodesVOCyKLldh7M"></a>
 
 ![Click "scooby-doo.unmasked.any.withloads.v0.56.zip"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-25.png)
 
