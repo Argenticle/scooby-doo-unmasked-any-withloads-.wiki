@@ -2,162 +2,162 @@
 # Setup LiveSplit for Autosplit
 
 
-### Double Click "LiveSplit"
+### 1. Double Click "LiveSplit"
 
-![Double Click "LiveSplit"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-0.png)
-
-
-### This window should open
-
-![This window should open](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-1.png)
+![Double Click "LiveSplit"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-0.png)
 
 
-### Right Click "LiveSplit"
+### 2. This window should open
 
-![Right Click "LiveSplit"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-2.png)
-
-
-### Click "Edit Layout"
-
-![Click "Edit Layout"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-3.png)
+![This window should open](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-1.png)
 
 
-### This window should open
+### 3. Right Click "LiveSplit"
 
-![This window should open](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-4.png)
-
-
-### Click "+"
-
-![Click "+"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-5.png)
+![Right Click "LiveSplit"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-2.png)
 
 
-### Click "Control"
+### 4. Click "Edit Layout"
 
-![Click "Control"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-6.png)
-
-
-### Click "button"
-
-![Click "button"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-7.png)
+![Click "Edit Layout"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-3.png)
 
 
-### Click "AutoSplit Integration"
+### 5. This window should open
 
-![Click "AutoSplit Integration"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-8.png)
-
-
-### Double Click "AutoSplit Integration"
-
-![Double Click "AutoSplit Integration"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-9.png)
+![This window should open](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-4.png)
 
 
-### This window should open
+### 6. Click "+"
 
-![This window should open](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-10.png)
-
-
-### Click "Browse..."
-
-![Click "Browse..."](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-11.png)
+![Click "+"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-5.png)
 
 
-### Click "AutoSplit" or the folder you have with autosplit
+### 7. Click "Control"
 
-![Click "AutoSplit" or the folder you have with autosplit](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-12.png)
+![Click "Control"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-6.png)
 
 
-### Click "AutoSplit"
+### 8. Click "button"
+
+![Click "button"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-7.png)
+
+
+### 9. Click "AutoSplit Integration"
+
+![Click "AutoSplit Integration"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-8.png)
+
+
+### 10. Double Click "AutoSplit Integration"
+
+![Double Click "AutoSplit Integration"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-9.png)
+
+
+### 11. This window should open
+
+![This window should open](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-10.png)
+
+
+### 12. Click "Browse..."
+
+![Click "Browse..."](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-11.png)
+
+
+### 13. Click "AutoSplit" or the folder you have with autosplit
+
+![Click "AutoSplit" or the folder you have with autosplit](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-12.png)
+
+
+### 14. Click "AutoSplit"
 Type = Application
 
 Icon should be 
 
-![Click "AutoSplit"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-13.png)
+![Click "AutoSplit"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-13.png)
 
 
-### Click "Open"
+### 15. Click "Open"
 
-![Click "Open"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-14.png)
-
-
-### Click "Browse..."
-
-![Click "Browse..."](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-15.png)
+![Click "Open"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-14.png)
 
 
-### Click "settings.toml"
+### 16. Click "Browse..."
 
-![Click "settings.toml"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-16.png)
-
-
-### Click "Open"
-
-![Click "Open"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-17.png)
+![Click "Browse..."](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-15.png)
 
 
-### Click "Okay"
+### 17. Click "settings.toml"
 
-![Click "Okay"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-18.png)
-
-
-### Right Click "LiveSplit"
-
-![Right Click "LiveSplit"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-19.png)
+![Click "settings.toml"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-16.png)
 
 
-### Click "Save Layout As..."
+### 18. Click "Open"
 
-![Click "Save Layout As..."](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-20.png)
-
-
-### Choose Location and Name
-
-![Choose Location and Name](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-21.png)
+![Click "Open"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-17.png)
 
 
-### Click "Save"
+### 19. Click "Okay"
 
-![Click "Save"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-22.png)
-
-
-### Right Click "DropDown"
-
-![Right Click "DropDown"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-23.png)
+![Click "Okay"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-18.png)
 
 
-### Click "Settings"
+### 20. Right Click "LiveSplit"
 
-![Click "Settings"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-24.png)
-
-
-### Click "Set Hotkey..." for Start/Split
-
-![Click "Set Hotkey..." for Start/Split](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-25.png)
+![Right Click "LiveSplit"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-19.png)
 
 
-#### Click "Set Hotkey..." for Reset
+### 21. Click "Save Layout As..."
 
-![Click "Set Hotkey..." for Reset](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-26.png)
-
-
-#### Click "Set Hotkey..." for Undo
-
-![Click "Set Hotkey..." for Undo](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-27.png)
+![Click "Save Layout As..."](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-20.png)
 
 
-#### Click "Set Hotkey..." for Skip
+### 22. Choose Location and Name
 
-![Click "Set Hotkey..." for Skip](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-28.png)
-
-
-#### Click "Set Hotkey..." for Pause
-
-![Click "Set Hotkey..." for Pause](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-29.png)
+![Choose Location and Name](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-21.png)
 
 
-### Click "Okay"
+### 23. Click "Save"
 
-![Click "Okay"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-30.png)
+![Click "Save"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-22.png)
+
+
+### 24. Right Click "DropDown"
+
+![Right Click "DropDown"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-23.png)
+
+
+### 25. Click "Settings"
+
+![Click "Settings"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-24.png)
+
+
+### 26. Click "Set Hotkey..." for Start/Split
+
+![Click "Set Hotkey..." for Start/Split](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-25.png)
+
+
+#### 26.1. Click "Set Hotkey..." for Reset
+
+![Click "Set Hotkey..." for Reset](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-26.png)
+
+
+#### 26.2. Click "Set Hotkey..." for Undo
+
+![Click "Set Hotkey..." for Undo](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-27.png)
+
+
+#### 26.3. Click "Set Hotkey..." for Skip
+
+![Click "Set Hotkey..." for Skip](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-28.png)
+
+
+#### 26.4. Click "Set Hotkey..." for Pause
+
+![Click "Set Hotkey..." for Pause](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-29.png)
+
+
+### 27. Click "Okay"
+
+![Click "Okay"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-30.png)
 
 
 
