@@ -2,10 +2,12 @@
 ![Auto Split Zoomed In](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/problems/ZoomedIn.png)
 ###  - Why did this happen?
 - The capture region was already zoomed in (Aka you already had selected 'select region' or align region)
+- The captured region did not match/look similar to the Align Region Image
+- dolphin ratio is not 4:3
 
 ### - How to prevent
 + Click select window
-+ select appilction/window
++ select application/window
 + click align region
 + select image
 
@@ -18,8 +20,3 @@
 + click select window
 + align region
 + select loading screen (the game must match this screem)
-
-------------
-
-## 3. The align region, zooms into the image to much
-+ dolpin must be in 4:3 ratio
