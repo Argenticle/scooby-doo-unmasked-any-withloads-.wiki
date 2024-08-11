@@ -1,4 +1,5 @@
 ## 1. Capture region is zoomed in?
+![Auto Split Zoomed In](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/problems/ZoomedIn.png)
 ###  - Why did this happen?
 - The capture region was already zoomed in (Aka you already had selected 'select region' or align region)
 
