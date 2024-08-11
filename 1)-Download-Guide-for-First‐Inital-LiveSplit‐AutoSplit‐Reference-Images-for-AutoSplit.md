@@ -1,172 +1,172 @@
-### 1. Click "LiveSplit 1.8.29" <a name="4nuhcfDGO5GJRqx52-IQb"></a>
+### 1. Click "LiveSplit 1.8.29"
 [Link to Download](https://livesplit.org/downloads/)
 
-![Click "LiveSplit 1.8.29"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-0.png)
+![Click "LiveSplit 1.8.29"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-0.png)
 
 
-### 2. Click "Save As..." <a name="ZheSpKlACd2DdAD2VXwiU"></a>
+### 2. Click "Save As..."
 
-![Click "Save As..."](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-1.png)
-
-
-### 3. Click "Save" <a name="d9qY9V3lNjx9fX4YsI1KJ"></a>
-
-![Click "Save"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-2.png)
+![Click "Save As..."](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-1.png)
 
 
-### 4. Go Autosplit download <a name="VHSO3Gm-tqozHbVWmyA9P"></a>
+### 3. Click "Save"
+
+![Click "Save"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-2.png)
+
+
+### 4. Double Click "LiveSplit" (Extract File)
+
+![Double Click "LiveSplit" (Extract File)](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-3.png)
+
+
+#### 4.1. Click "Extract all"
+
+![Click "Extract all"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-4.png)
+
+
+#### 4.2. Click "Show extracted files when complete"
+
+![Click "Show extracted files when complete"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-5.png)
+
+
+#### 4.3. Click "Extract"
+
+![Click "Extract"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-6.png)
+
+
+#### 4.4. Wait
+
+![Wait](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-7.png)
+
+
+#### 4.5. Click "Up to "Documents" (Alt + Up Arrow)"
+
+![Click "Up to "Documents" (Alt + Up Arrow)"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-8.png)
+
+
+### 5. Go Autosplit download
 [Link to Github Download](https://github.com/Toufool/AutoSplit/releases)
 
-![Go Autosplit download](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-3.png)
+![Go Autosplit download](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-9.png)
 
 
-### 5. Click Lastest Version <a name="qWaDI_xQ-cI1yt9cskBUS"></a>
+### 6. Click Lastest Version
 I recommend Python 3.12
 
-![Click Lastest Version](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-4.png)
+![Click Lastest Version](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-10.png)
 
 
-### 6. Click "Save As..." <a name="wzck10gD-N4-lNpotB9K3"></a>
+### 7. Click "Save As..."
 
-![Click "Save As..."](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-5.png)
-
-
-### 7. Click "Save" <a name="sbNiblnCOc31-YzQNhw9p"></a>
-
-![Click "Save"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-6.png)
+![Click "Save As..."](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-11.png)
 
 
-### 8. Double Click "LiveSplit" (Extract File) <a name="KnKG-IF-8eXxv8ZxGuGsL"></a>
+### 8. Click "Save"
 
-![Double Click "LiveSplit" (Extract File)](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-7.png)
-
-
-#### 8.1. Click "Extract all" <a name="Kc50G_gTyKxmLy5pevft8"></a>
-
-![Click "Extract all"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-8.png)
+![Click "Save"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-12.png)
 
 
-#### 8.2. Click "Show extracted files when complete" <a name="U5uieI5x6hb5ubrjY2Puk"></a>
-
-![Click "Show extracted files when complete"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-9.png)
+### 9. Double Click "AutoSplit" (Extract File)
 
 
-#### 8.3. Click "Extract" <a name="fTfq0txcpaJzTTFyfWU_j"></a>
-
-![Click "Extract"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-10.png)
+![Double Click "AutoSplit" (Extract File)](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-13.png)
 
 
-#### 8.4. Wait <a name="zMrNhWQwZVaS4SVNSevMK"></a>
+#### 9.1. Click "Extract all"
 
-![Wait](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-11.png)
-
-
-#### 8.5. Click "Up to "Documents" (Alt + Up Arrow)" <a name="loQfuWhq3PbwgKWR1MYL5"></a>
-
-![Click "Up to "Documents" (Alt + Up Arrow)"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-12.png)
+![Click "Extract all"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-14.png)
 
 
-### 9. Double Click "AutoSplit" (Extract File) <a name="GKs_r_cSC7EUtUeQQncH0"></a>
+#### 9.2. Click "Extract"
+
+![Click "Extract"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-15.png)
 
 
-![Double Click "AutoSplit" (Extract File)](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-13.png)
+#### 9.3. Wait
+
+![Wait](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-16.png)
 
 
-#### 9.1. Click "Extract all" <a name="6Nhw_5kldHqlVakmwFY9D"></a>
+#### 9.4. Click "Up to "Documents" (Alt + Up Arrow)"
 
-![Click "Extract all"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-14.png)
-
-
-#### 9.2. Click "Extract" <a name="hKL1vzj-Wd_EQWG1WoDS6"></a>
-
-![Click "Extract"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-15.png)
+![Click "Up to "Documents" (Alt + Up Arrow)"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-17.png)
 
 
-#### 9.3. Wait <a name="62RiN21xxM73T0uCKF2ub"></a>
-
-![Wait](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-16.png)
-
-
-#### 9.4. Click "Up to "Documents" (Alt + Up Arrow)" <a name="77gVbsmLzTBta8aZYu_gf"></a>
-
-![Click "Up to "Documents" (Alt + Up Arrow)"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-17.png)
-
-
-### 10. Go to download component <a name="Ta5Rq6yXVIrVAwUtWTc9V"></a>
+### 10. Go to download component
 [https://github.com/Toufool/AutoSplit?tab=readme-ov-file#livesplit-integration-tutorial](https://github.com/Toufool/AutoSplit?tab=readme-ov-file#livesplit-integration-tutorial)
 
-![Go to download component](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-18.png)
+![Go to download component](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-18.png)
 
 
-### 11. Click "here" <a name="Qb_PAcPm1Dw_-3McHXK9e"></a>
+### 11. Click "here"
 
-![Click "here"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-19.png)
-
-
-### 12. Click "Save As..." <a name="AFTOZwAD0cYgzwTKhhJLv"></a>
-
-![Click "Save As..."](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-20.png)
+![Click "here"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-19.png)
 
 
-### 13. Click "LiveSplit" <a name="jhLLzfvwERqA16TAn8ozl"></a>
+### 12. Click "Save As..."
 
-![Click "LiveSplit"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-21.png)
-
-
-### 14. Click "Components" <a name="xrysrddMCvGuAPkss7oEs"></a>
-
-![Click "Components"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-22.png)
+![Click "Save As..."](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-20.png)
 
 
-### 15. Click "Save" <a name="KZhBJbarSmlTb0wQOyMBd"></a>
+### 13. Click "LiveSplit"
 
-![Click "Save"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-23.png)
+![Click "LiveSplit"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-21.png)
 
 
-### 16. Go to github <a name="HtdQllEU4HgB7ONaQQ1LA"></a>
+### 14. Click "Components"
+
+![Click "Components"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-22.png)
+
+
+### 15. Click "Save"
+
+![Click "Save"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-23.png)
+
+
+### 16. Go to github
 [https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/releases](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/releases)
 
-![Go to github](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-24.png)
+![Go to github](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-24.png)
 
 
-### 17. Click "scooby-doo.unmasked.any.withloads" the latest version <a name="5u7BgfodesVOCyKLldh7M"></a>
+### 17. Click "scooby-doo.unmasked.any.withloads" the latest version
 
-![Click "scooby-doo.unmasked.any.withloads.v0.56.zip"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-25.png)
-
-
-### 18. Click "Save As..." <a name="33rnpuApX30OE3mzxsmCT"></a>
-
-![Click "Save As..."](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-26.png)
+![Click "scooby-doo.unmasked.any.withloads" the latest version](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-25.png)
 
 
-### 19. Save spot you want to and Click "‎Save" <a name="EWw5VBEbdROszbI_3urab"></a>
+### 18. Click "Save As..."
 
-![Save spot you want to and Click "‎Save"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-27.png)
-
-
-### 20. Double Click "scooby-doo.unmasked" (Extract File) <a name="DL5vNDffWxTHFNvdtiNH0"></a>
-
-![Double Click "scooby-doo.unmasked" (Extract File)](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-28.png)
+![Click "Save As..."](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-26.png)
 
 
-#### 20.1. Click "Extract all" <a name="-Plsz5cl0omS94UcjD_y8"></a>
+### 19. Save spot you want to and Click "‎Save"
 
-![Click "Extract all"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-29.png)
-
-
-#### 20.2. Click "Extract" <a name="DTdcAtK-XrQ3_Si6vbm_s"></a>
-
-![Click "Extract"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-30.png)
+![Save spot you want to and Click "‎Save"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-27.png)
 
 
-#### 20.3. Wait <a name="hZGj9Nhkxif19jZZywMjk"></a>
+### 20. Double Click "scooby-doo.unmasked" (Extract File)
 
-![Wait](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-31.png)
+![Double Click "scooby-doo.unmasked" (Extract File)](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-28.png)
 
 
-#### 20.4. Click "Up to "Documents" (Alt + Up Arrow)" <a name="9SAK-MF8HTZLpw6hzbwyh"></a>
+#### 20.1. Click "Extract all"
 
-![Click "Up to "Documents" (Alt + Up Arrow)"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/blob/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit/step-32.png)
+![Click "Extract all"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-29.png)
+
+
+#### 20.2. Click "Extract"
+
+![Click "Extract"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-30.png)
+
+
+#### 20.3. Wait
+
+![Wait](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-31.png)
+
+
+#### 20.4. Click "Up to "Documents" (Alt + Up Arrow)"
+
+![Click "Up to "Documents" (Alt + Up Arrow)"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-download_guide_for_first_inital_livesplit_autosplit_reference_images_for_autosplit_/step-32.png)
 
 
 
