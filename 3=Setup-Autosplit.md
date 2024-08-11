@@ -130,7 +130,7 @@ MAKE SURE PRESS START SCREEN
 
 
 ### 22. Click "Open"
-
+MAKE SURE ALIGN REGION IMAGE MATCHES DOLPHIN\SCREEN otherwise you will have to repeat steps 15 -22 again
 ![Click "Open"](https://raw.githubusercontent.com/Argenticle/scooby-doo-unmasked-any-withloads-/main/steps-setup_autosplit_/step-25.png)
 
 
