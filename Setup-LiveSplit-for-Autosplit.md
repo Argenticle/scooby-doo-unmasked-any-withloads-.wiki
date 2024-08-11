@@ -1,7 +1,4 @@
 
-# Setup LiveSplit for Autosplit
-
-
 ### 1. Double Click "LiveSplit"
 
 ![Double Click "LiveSplit"](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/tree/main/steps-setup_livesplit_for_autosplit/step-0.png)
